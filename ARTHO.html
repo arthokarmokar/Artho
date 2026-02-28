@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Artho Karmokar | Medical Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0b1c2d;
+    color:white;
+}
+
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:#07121f;
+    display:flex;
+    justify-content:space-between;
+    padding:20px 8%;
+    z-index:1000;
+}
+
+nav h2{
+    color:#00d4ff;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#00d4ff;
+}
+
+section{
+    padding:100px 8%;
+}
+
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+}
+
+.hero img{
+    width:260px;
+    border-radius:15px;
+}
+
+.hero-text{
+    max-width:600px;
+}
+
+.hero-text h1{
+    font-size:45px;
+}
+
+.hero-text span{
+    color:#00d4ff;
+}
+
+.typing{
+    font-size:20px;
+    color:#00d4ff;
+    height:30px;
+    margin-top:10px;
+}
+
+.section-title{
+    font-size:28px;
+    margin-bottom:30px;
+    color:#00d4ff;
+}
+
+.card{
+    background:#12263a;
+    padding:25px;
+    border-radius:12px;
+    margin-bottom:20px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    background:#163a59;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    border-radius:30px;
+    background:#00d4ff;
+    color:black;
+    font-weight:600;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:white;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#07121f;
+}
+
+@media(max-width:768px){
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+    .hero img{
+        margin-top:30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Artho</h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#family">Family</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#goal">Objective</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="home" class="hero">
+    <div class="hero-text">
+        <h1>Artho <span>Karmokar</span></h1>
+        <div class="typing" id="typing"></div>
+        <br>
+        <a href="#contact" class="btn">Connect With Me</a>
+    </div>
+    <img src="profile.jpg" alt="Profile">
+</section>
+
+<section id="family">
+    <h2 class="section-title">Family</h2>
+    <div class="card">
+        Father: Parimal Chandra Karmokar<br>
+        Mother: Shila Karmaker
+    </div>
+</section>
+
+<section id="education">
+    <h2 class="section-title">Education</h2>
+    <div class="card">Primary: Primary Town Govt Primary School</div>
+    <div class="card">Secondary: Bindubasini Govt Boys High School</div>
+    <div class="card">College: St. Joseph Higher Secondary School</div>
+</section>
+
+<section id="goal">
+    <h2 class="section-title">Professional Objective</h2>
+    <div class="card">
+        To pursue a career in medicine with academic excellence,
+        clinical competence, and a commitment to advancing healthcare standards.
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact</h2>
+    <div class="card">
+        Instagram: 
+        <a href="https://www.instagram.com/karmokarartho345/" target="_blank" style="color:#00d4ff; text-decoration:none;">
+            @karmokarartho345
+        </a>
+    </div>
+</section>
+
+<footer>
+    © 2026 Artho Karmokar | Medical Portfolio
+</footer>
+
+<script>
+const text = "Medical Aspirant | Future Doctor";
+let i = 0;
+
+function typeEffect(){
+    if(i < text.length){
+        document.getElementById("typing").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typeEffect, 60);
+    }
+}
+typeEffect();
+</script>
+
+</body>
+</html>
